@@ -263,6 +263,8 @@ h2 {
   padding: 3rem 2rem 4rem;
   max-width: 1200px;
   margin: 0 auto;
+    font-family: "Roboto", sans-serif;
+  
 }
 
 .why-webdev-intro {
@@ -307,6 +309,13 @@ h2 {
   border: 1px solid rgba(15, 23, 42, 0.08);
   padding: 2rem;
   box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 50px rgba(15, 23, 42, 0.12);
+  border-color: rgba(0, 98, 255, 0.25);
 }
 
 .why-card-large {
