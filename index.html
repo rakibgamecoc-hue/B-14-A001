@@ -6,115 +6,149 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignment for batch 14 A001</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
-    <nav>
-        <img src="./assets/logo.png">
-        <a href="#">Speakers </a>
-        <a href="#">Schedule</a>
-        <a href="#">Tracks</a>
-        <a href="#">Venue</a>
-        <a href="#">Blog</a>
-        <button>Register Now</button>
+    <nav class="site-nav">
+        <img class="nav-logo" src="./assets/logo.png">
+        <a class="nav-link" href="#">Speakers </a>
+        <a class="nav-link" href="#">Schedule</a>
+        <a class="nav-link" href="#">Tracks</a>
+        <a class="nav-link" href="#">Venue</a>
+        <a class="nav-link" href="#">Blog</a>
+        <button class="btn btn-primary nav-button">Register Now</button>
     </nav>
-    <header>
-        <img src="./assets/banner.jpg" alt="Banner of Devconf 2026"> <!-- background image as banner  -->
-        <h1>Code. Connect. Create</h1>
-        <h2>Join 4,000 engineers, founders, and builders at the premier developer conference of 2026. Three days of
-            cuting-edge talks, hands-on workshops, and meaningful connections.</h2>
-
-        <button>Register Now</button>
+    <header class="hero-section">
+        <!-- background image as banner  -->
+        <h1 class="hero-title">Code.<i>Connect.</i> Create</h1>
+        <div class="h2-container">
+            <h2 class="hero-subtitle">Join 4,000 engineers, founders, and builders at the premier developer conference
+                of
+                2026. Three days of
+                cuting-edge talks, hands-on workshops, and meaningful connections.</h2>
+        </div>
+        <button class="btn reg-button btn-primary">Register Now</button>
 
     </header>
 
-    <main>
-        <h3>Meet the Speakers</h3>
+  <div class="speaker-kicker">
+            <h3 class="speaker-section-title">Meet the Speakers</h3>
+        </div>
+    <main class="speakers-section">
 
-<!--  speakers section -->
-
-        <img src="./assets/andrej.png" alt="image of andrej karpathy from anthropic">
-        <p>AI/ML</p>
-        <p><b>Andrej Karpathy</b></p>
-        <p>pretraining team, Anthropic</p>
-
+        <!--  speakers section -->
+        <div class="speaker-card">
+            <img class="speaker-image" src="./assets/andrej.png" alt="image of andrej karpathy from anthropic">
+            <p class="speaker-category">AI/ML</p>
+            <p class="speaker-name"><b>Andrej Karpathy</b></p>
+            <p class="speaker-role">pretraining team, Anthropic</p>
+        </div>
         <!---->
-
-        <img src="./assets/demis.png" alt="image of Demis Hassabis the co-founder and CEO of DeepMid">
-        <p>CLOUD & DEVOPS</p>
-        <p><b>Demis Hassabis </b></p>
-        <p>Co-founder and CEO, Google DeepMind</p>
- 
+        <div class="speaker-card">
+            <img class="speaker-image" src="./assets/demis.png"
+                alt="image of Demis Hassabis the co-founder and CEO of DeepMid">
+            <p class="speaker-category">CLOUD & DEVOPS</p>
+            <p class="speaker-name"><b>Demis Hassabis </b></p>
+            <p class="speaker-role">Co-founder and CEO, Google DeepMind</p>
+        </div>
         <!---->
-
-        <img src="./assets/gary.png" alt="this is a image of Gary Marcus the front-end developer">
-        <p>FRONTEND</p>
-        <p><b>Gary Marcus</b></p>
-        <p>Staff Engineer, Vercel</p>
-
-         <!---->
-
-       <img src="./assets/mustafa.png" alt="Mustafa Suleyman the CEO of Microsoft AI">
-       <p>Security</p>
-       <p><b>Mustafa Suleyman</b></p>
-       <p>CEO of Microsoft AI</p>
-
+        <div class="speaker-card">
+            <img class="speaker-image" src="./assets/gary.png"
+                alt="this is a image of Gary Marcus the front-end developer">
+            <p class="speaker-category">FRONTEND</p>
+            <p class="speaker-name"><b>Gary Marcus</b></p>
+            <p class="speaker-role">Staff Engineer, Vercel</p>
+        </div>
+        <!---->
+        <div class="speaker-card">
+            <img class="speaker-image" src="./assets/mustafa.png" alt="Mustafa Suleyman the CEO of Microsoft AI">
+            <p class="speaker-category-text">Security</p>
+            <p class="speaker-name"><b>Mustafa Suleyman</b></p>
+            <p class="speaker-role">CEO of Microsoft AI</p>
+        </div>
 
     </main>
 
-    <aside>
-     
-       <h4> Secure Your Spot </h4>
-       <p>Early-bird pricing ends August 15, 2026</p>
-       
-      <!--  price section -->
+    <aside class="pricing-section">
 
-      <P>STANDARD</P>
-      <p><b>$399</b></p>
-      <p>per person</p>
-      <ul>
-        <li>Access to all  3 conference days</li>
-        <li>48 curated technical talks</li>
-        <li>2 workshop sessions</li>
-        <li>Networking lunch & coffee breaks</li>
-        <li>Conference swag bag</li>
-        <li>Digital recordings (30 days)</li>
-        <button>Get started</button>
-      </ul>
-    
-          <!---->
+        <h4 class="section-title">Secure Your Spot</h4>
+        <p class="pricing-intro">Early-bird pricing ends August 15, 2026</p>
 
-        <P>PRO</P>
-      <p><b>$749</b></p>
-      <p>per person</p>
-      <ul>
-        <li>Everything in standard</li>
-        <li>Unlimited workshop access</li>
-        <li>Speaker meet & greet</li>
-        <li>VIP networking dinner</li>
-        <li>Lifetime recording access</li>
-        <li>1-to-1 mentorship (30 min)</li>
-        <button>Get Pro</button>
-      </ul>
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <p class="pricing-card-title">STANDARD</p>
+                <p class="pricing-card-price">$399</p>
+                <p class="pricing-card-detail">per person</p>
+                <ul class="pricing-list">
+                    <li>Access to all 3 conference days</li>
+                    <li>48 curated technical talks</li>
+                    <li>2 workshop sessions</li>
+                    <li>Networking lunch & coffee breaks</li>
+                    <li>Conference swag bag</li>
+                    <li>Digital recordings (30 days)</li>
+                </ul>
+                <button class="btn btn-secondary price-button">Get Standard</button>
+            </div>
 
-        <!---->
 
-        <P>TEAM</P>
-      <p><b>$5999</b></p>
-      <p>up to 10 people</p>
-      <ul>
-        <li>Everything in pro (10 seats)</li>
-        <li>Dedicated team lounge access</li>
-        <li>Private workshop booking</li>
-        <li>Company logo on event page</li>
-        <li>Recruitment booth (1 day)</li>
-        <li>Priority customer support</li>
-        <button>Contact Us</button>
-      </ul>
+
+
+
+            <div class="pricing-card featured">
+                <p class="pricing-card-title">PRO</p>
+                <p class="pricing-card-price">$749</p>
+                <p class="pricing-card-detail">per person</p>
+                <ul class="pricing-list">
+                    <li>Everything in Standard</li>
+                    <li>Unlimited workshop access</li>
+                    <li>Speaker meet & greet</li>
+                    <li>VIP networking dinner</li>
+                    <li>Lifetime recording access</li>
+                    <li>1-on-1 mentorship (30 min)</li>
+                </ul>
+                <button class="btn btn-primary price-button">Get Pro</button>
+            </div>
+
+
+
+
+            <div class="pricing-card">
+                <p class="pricing-card-title">TEAM</p>
+                <p class="pricing-card-price">$5,999</p>
+                <p class="pricing-card-detail">up to 10 people</p>
+                <ul class="pricing-list">
+                    <li>Everything in Pro (10 seats)</li>
+                    <li>Dedicated team lounge access</li>
+                    <li>Private workshop booking</li>
+                    <li>Company logo on event page</li>
+                    <li>Recruitment booth (1 day)</li>
+                    <li>Priority customer support</li>
+                </ul>
+                <button class="btn btn-secondary price-button">Contact Us</button>
+            </div>
+        </div>
+
+
 
 
     </aside>
 
+
+    <footer class="site-footer">
+        <p class="footer-text">©2026 DevConf. All right reserved.</p>
+        <a class="footer-link" href="#">Privacy policy</a>
+        <a class="footer-link" href="#">Terms of Service</a>
+    </footer>
 </body>
 
 </html>
